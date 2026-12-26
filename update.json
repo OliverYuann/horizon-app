@@ -1,7 +1,7 @@
 {
   "minimumSystem" : "26.0",
-  "notes" : "A moving lock screen, a black hole you can play with, Claude's tasks in the island, and files that fall off the shelf into its hole.",
-  "sha256" : "9ea24d726eb0b89d8c0930a88acec6b08dbf7bcdcf01c941bb41e2a68533fcc1",
-  "size" : 3438486,
-  "version" : "5.0"
+  "notes" : "A smaller, rounder hole at your camera that bends round Apple's island. Chat with Claude and with dot from the island, once you add your key. A shelf that works on every desktop and takes files, notes and links without dragging. New ways to play with the black hole.",
+  "sha256" : "53710aa2cff37b4affa93fb177535f9eb8b63650e385db9bacf0716e3c27c747",
+  "size" : 3742565,
+  "version" : "6.0"
 }
