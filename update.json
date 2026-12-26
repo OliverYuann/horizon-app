@@ -1,7 +1,7 @@
 {
   "minimumSystem" : "26.0",
-  "notes" : "A smaller, rounder hole at your camera that bends round Apple's island. Chat with Claude and with dot from the island, once you add your key. A shelf that works on every desktop and takes files, notes and links without dragging. New ways to play with the black hole.",
-  "sha256" : "53710aa2cff37b4affa93fb177535f9eb8b63650e385db9bacf0716e3c27c747",
-  "size" : 3742565,
-  "version" : "6.0"
+  "notes" : "The black hole is much smaller and shaped round your camera. The open island is one small panel that floats under it, with what needs you first and ready to type. New: a small card drops down when something needs you. Quicker chat, no pause when play starts, less memory after it.",
+  "sha256" : "be8b5de9f8e4a179dda0b980748bcd59f5fb773e820503e7307b618e72f432ee",
+  "size" : 3740924,
+  "version" : "6.1"
 }
